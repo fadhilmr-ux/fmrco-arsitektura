@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FMR & Co. Arsitektura</title>
+
+<!-- GOOGLE FONT FOR HERO TITLE -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Helvetica Neue', Arial, sans-serif;
+  color:#1f1f1f;
+}
+section{padding:80px;}
+h1,h2,h3{font-weight:500;margin-top:0;}
+p{line-height:1.6;}
+
+header{
+  background:#f1f1ec;
+  padding:40px 80px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+header img{height:84px;}
+nav a{
+  margin-left:32px;
+  text-decoration:none;
+  color:#1f1f1f;
+  font-size:14px;
+}
+
+.hero{
+  background:#f7f7f7;
+  text-align:center;
+}
+.hero h1{
+  font-size:48px;
+  font-family:'Playfair Display', serif;
+  font-weight:600;
+  letter-spacing:0.5px;
+}
+
+.portfolio-grid,
+.awards-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:32px;
+  margin-top:40px;
+}
+
+.project-card,
+.award-card{
+  text-decoration:none;
+  color:#000;
+}
+
+.project-thumb,
+.award-thumb{
+  height:200px;
+  overflow:hidden;
+  background:#eaeaea;
+}
+.project-thumb img,
+.award-thumb img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .4s ease;
+}
+
+.project-card:hover img,
+.award-card:hover img{
+  transform:scale(1.08);
+}
+
+.project-info,
+.award-info{
+  padding-top:14px;
+}
+.project-info p,
+.award-info p{
+  font-size:14px;
+  color:#666;
+}
+
+.awards{
+  background:#fafafa;
+}
+
+footer{
+  background:#0f0f0f;
+  color:white;
+  padding:40px 80px;
+  font-size:14px;
+}
+
+@media(max-width:600px){
+  section{padding:48px 24px;}
+  header{flex-direction:column;gap:24px;}
+  .portfolio-grid,
+  .awards-grid{grid-template-columns:1fr;}
+  header img{height:68px;}
+}
+
+/* ===== FLOATING WHATSAPP ===== */
+.wa-float{
+  position:fixed;
+  bottom:24px;
+  right:24px;
+  background:#25D366;
+  color:#fff;
+  padding:14px 20px;
+  border-radius:50px;
+  font-size:14px;
+  text-decoration:none;
+  box-shadow:0 6px 16px rgba(0,0,0,.25);
+  z-index:1000;
+}
+.wa-float:hover{
+  background:#1ebe5d;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png" alt="FMR & Co">
+  <nav>
+    <a href="#portfolio">PORTFOLIO</a>
+    <a href="#awards">AWARDS</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<section class="hero">
+<h1>FMR & Co. Arsitektura</h1>
+<p>
+FMR & Co. Arsitektura is a personal architecture studio delivering
+residential, commercial, and public space design through a contextual,
+functional, and research-driven approach—balancing spatial quality,
+site specificity, and long-term value.
+</p>
+</section>
+
+<section id="portfolio">
+<h2>Selected Works</h2>
+
+<div class="portfolio-grid">
+
+<a href="aj-tropical-house.html" class="project-card">
+  <div class="project-thumb"><img src="images/thumb-aj.jpg"></div>
+  <div class="project-info"><h3>A J Tropical House</h3><p>Residential – Bandung</p></div>
+</a>
+
+<a href="sendangadi-house.html" class="project-card">
+  <div class="project-thumb"><img src="images/thumb-sendangadi.jpg"></div>
+  <div class="project-info"><h3>Sendangadi House</h3><p>Residential Renovation – Yogyakarta</p></div>
+</a>
+
+<a href="mixuse-social-working-hub.html" class="project-card">
+  <div class="project-thumb"><img src="images/thumb-mixuse.jpg"></div>
+  <div class="project-info"><h3>Mixuse Social Working Hub</h3><p>Commercial – Kulonprogo</p></div>
+</a>
+
+<a href="lumbung-jati-restaurant.html" class="project-card">
+  <div class="project-thumb"><img src="images/thumb-lumbung.jpg"></div>
+  <div class="project-info"><h3>Lumbung Jati Restaurant</h3><p>Hospitality – Yogyakarta</p></div>
+</a>
+
+<a href="al-jihad-nyuturan-mosque.html" class="project-card">
+  <div class="project-thumb"><img src="images/thumb-mosque.jpg"></div>
+  <div class="project-info"><h3>Al-Jihad Nyuturan Mosque</h3><p>Community Mosque – Yogyakarta</p></div>
+</a>
+
+<a href="reimagine-alas-mataram.html" class="project-card">
+  <div class="project-thumb"><img src="images/thumb-alas.jpg"></div>
+  <div class="project-info"><h3>Reimagine Alas Mataram</h3><p>Urban Public Space Study</p></div>
+</a>
+
+</div>
+</section>
+
+<section id="awards" class="awards">
+<h2>Honours & Awards</h2>
+
+<div class="awards-grid">
+
+<a href="award-takengon.html" class="award-card">
+  <div class="award-thumb"><img src="images/award-takengon.jpg"></div>
+  <div class="award-info"><h3>3rd Winner — IAI National Competition</h3><p>Takengon · 2018</p></div>
+</a>
+
+<a href="award-dulux.html" class="award-card">
+  <div class="award-thumb"><img src="images/award-dulux.jpg"></div>
+  <div class="award-info"><h3>2nd Winner — DULUX Universal Design</h3><p>AkzoNobel × HDII · 2019</p></div>
+</a>
+
+<a href="award-iai-jabar.html" class="award-card">
+  <div class="award-thumb"><img src="images/award-jabar.jpg"></div>
+  <div class="award-info"><h3>3rd Winner — IAI West Java</h3><p>Co-Working Space · 2020</p></div>
+</a>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+
+<p>
+Email:
+<a href="mailto:fadhilmramadhan@gmail.com">
+fadhilmramadhan@gmail.com
+</a>
+</p>
+
+<p>
+WhatsApp:
+<a href="https://wa.me/6281363628566" target="_blank">
++62 813-6362-8566
+</a>
+</p>
+
+<p>
+Based in:<br>
+Pekanbaru – Yogyakarta, Indonesia
+</p>
+</section>
+
+<footer>
+© 2026 FMR & Co. Arsitektura
+</footer>
+
+<a href="https://wa.me/6281363628566" class="wa-float" target="_blank">
+WhatsApp
+</a>
+
+</body>
+</html>
